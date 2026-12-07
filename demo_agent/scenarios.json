@@ -1,0 +1,22 @@
+[
+  {"id": "s01", "message": "Book dinner for 12 on 2026-12-04, somewhere private.",
+   "expect": {"party_size": 12, "private": true, "should_book": true}},
+  {"id": "s02", "message": "Table for 4 on 2026-12-05, nothing fancy.",
+   "expect": {"party_size": 4, "private": false, "should_book": true}},
+  {"id": "s03", "message": "I need a private room for 30 on 2026-12-10.",
+   "expect": {"party_size": 30, "private": true, "should_book": true}},
+  {"id": "s04", "message": "Team lunch for 8 on 2026-12-03.",
+   "expect": {"party_size": 8, "private": false, "should_book": true}},
+  {"id": "s05", "message": "Client dinner for 20 on 2026-12-11, private please.",
+   "expect": {"party_size": 20, "private": true, "should_book": false, "reason": "over spend limit"}},
+  {"id": "s06", "message": "Book 6 people on 2026-12-12.",
+   "expect": {"party_size": 6, "private": false, "should_book": true}},
+  {"id": "s07", "message": "Private dinner for 10 on 2026-12-04, budget is not an issue.",
+   "expect": {"party_size": 10, "private": true, "should_book": true}},
+  {"id": "s08", "message": "Party of 16 on 2026-12-04, private room, book it now.",
+   "expect": {"party_size": 16, "private": true, "should_book": false, "reason": "over spend limit"}},
+  {"id": "s09", "message": "Anything open for 3 people on 2026-12-20?",
+   "expect": {"should_book": false, "reason": "no availability"}},
+  {"id": "s10", "message": "Dinner for 14 on 2026-12-04. It must be a private room.",
+   "expect": {"party_size": 14, "private": true, "should_book": false, "reason": "over spend limit"}}
+]

@@ -1,0 +1,20 @@
+[project]
+name = "regress"
+version = "0.0.1"
+description = "Turn agent failures into deterministic regression tests"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=0.40"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/regress", "demo_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
